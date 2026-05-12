@@ -1,0 +1,41 @@
+{
+  "_comment": "Copy this file to config.json and fill in your real values. config.json is gitignored so secrets don't leak. notifier.type can be 'ntfy' (free, no signup) or 'pushover'.",
+
+  "notifier": {
+    "type": "ntfy",
+    "ntfy": {
+      "server": "https://ntfy.sh",
+      "topic": "REPLACE_WITH_A_HARD_TO_GUESS_TOPIC_NAME"
+    },
+    "pushover": {
+      "user_key": "REPLACE_WITH_YOUR_USER_KEY",
+      "app_token": "REPLACE_WITH_YOUR_APP_TOKEN"
+    }
+  },
+
+  "vinted": {
+    "domain": "www.vinted.fr",
+    "currency": "EUR"
+  },
+
+  "searches": [
+    {
+      "name": "square ray bans women vintage",
+      "query": "square ray bans women vintage",
+      "max_price": 50,
+      "min_price": 0,
+      "allowed_conditions": [
+        "Very good",
+        "Good",
+        "Très bon état",
+        "Bon état"
+      ]
+    }
+  ],
+
+  "polling": {
+    "per_page": 30,
+    "request_timeout_seconds": 20,
+    "_polling_interval_note": "Polling interval is set in the launchd plist (StartInterval), not here."
+  }
+}

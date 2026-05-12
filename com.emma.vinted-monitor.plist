@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.emma.vinted-monitor</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/emmadillon/Documents/Claude/Projects/Vinted Notification/.venv/bin/python3</string>
+        <string>/Users/emmadillon/Documents/Claude/Projects/Vinted Notification/vinted_monitor.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/emmadillon/Documents/Claude/Projects/Vinted Notification</string>
+
+    <!-- Run every 15 minutes (900 seconds). Edit this number to change frequency. -->
+    <key>StartInterval</key>
+    <integer>900</integer>
+
+    <!-- Don't run while the system is on battery saver / asleep -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/emmadillon/Documents/Claude/Projects/Vinted Notification/launchd.out.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/emmadillon/Documents/Claude/Projects/Vinted Notification/launchd.err.log</string>
+
+    <!-- Make sure /usr/local/bin etc are on PATH so `python3` resolves -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>
